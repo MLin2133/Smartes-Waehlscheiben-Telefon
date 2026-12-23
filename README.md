@@ -38,7 +38,7 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 * **Wemos D1 Mini (ESP8266, 4 MB Flash)**
 * **Leitungsübertrager `600 Ω : 600 Ω`** (z. B. `EI-14` Audiotransformator zur galvanischen Trennung von der Telefonleitung)
 * **5V-Relais-Modul (1-Kanal, optoentkoppelt)** (zum Belegen/Trennen der `a/b`-Amtsleitung)
-* **H-Brücken-Motortreiber (DRV8833oderTB6612FNGempfohlen)** (kompakt & verlustarm zum Ansteuern der mechanischen Telefon-Glocke mit 20–25 Hz Wechselimpulsen; alternativL298N, benötigt aber viel Platz und hat ca. 2–3 V Spannungsabfall)
+* **H-Brücken-Motortreiber (DRV8833 oder TB6612FNG empfohlen)** (kompakt & verlustarm zum Ansteuern der mechanischen Telefon-Glocke mit 20–25 Hz Wechselimpulsen; alternativL298N, benötigt aber viel Platz und hat ca. 2–3 V Spannungsabfall)
 * **DIY-DTMF-Mischer (Bauteile für ca. 0,50 €):**
   * `2× Widerstand 10 kΩ`
   * `1× Keramikkondensator 100 nF`
