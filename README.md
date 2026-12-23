@@ -1,4 +1,4 @@
-**BETA VERSION**
+# **BETA VERSION**
 # ☎️ Smartes Wählscheiben-Telefon Pro (ESP8266)
 
 Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) unsichtbar in ein modernes Smart-Home- & VoIP-Telefon! Ein im Gehäuse verbauter **ESP8266 (Wemos D1 Mini)** wertet die Impulse der Wählscheibe (**IWV**) aus, wandelt sie per **DIY-DTMF-Generator (2-Pin-RC-Mischer)** in echte Mehrfrequenzwahl-Töne (**MFV**) für die FRITZ!Box um, steuert die **originalen mechanischen Messingglocken** an, löst **Smart-Home-Webhooks** aus und bietet ein passwortgeschütztes **Web-Dashboard** samt **ntfy-Push-Mitteilungen**.
