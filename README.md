@@ -45,7 +45,6 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
   * `2× Folien-/Elko-Kondensator 1 µF` (Audio-Auskopplung & Leitungsschutz)
 * **1× AC-Optokoppler** (LTV-814 oder PC817 mit antiparalleler 1N4148-Diode) + 1× 10 kΩ / 1 W Widerstand + 1× 1 µF / 100 V Folienkondensator (für eingehende Anruferkennung)
 * **12V DC Netzteil + 12V-auf-5V Step-Down-Wandler** (inkl. **`470 µF / 16V`** Elektrolytkondensator am 5V-Ausgang als Puffer für Glocke & Relais)
-* *(Optional)* **DFPlayer Mini + MicroSD-Karte** für echte Sprachansagen, Wählton oder Internet-Zeitansage in der Hörermuschel
 
 ### Pin-Belegung (Wemos D1 Mini)
 
@@ -59,7 +58,6 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 | **Leitungs-Relais** | `IN` (Hook-Relais) | `D4` (GPIO 2) | Schaltet Übertrager an `a/b`-Leitung (FRITZ!Box) |
 | **Glocken-Treiber** | `IN1` / `IN2` | `D0` (GPIO 16) / `D3` (GPIO 0) | Steuert H-Brücke (`DRV8833`/`L298N`) für Glockenspule |
 | **Anruferkennung (Opto)** | Kollektor / Emitter | `RX` (GPIO 3) / `G` | `INPUT_PULLUP`, `25 Hz` Rufsignal über `1 µF/100V` + `10 kΩ` |
-| **DFPlayer Mini *(opt.)*** | `RX` / `TX` | `TX` (GPIO 1) / `RX` (GPIO 3) | Bei USB-Upload kurz abziehen; `1 kΩ` in `RX`-Leitung |
 
 ![DIY_DTMF_Mischer_und_Übertrager](DIY_DTMF_Mischer_und_Übertrager.svg)
 
