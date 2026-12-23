@@ -65,26 +65,7 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 
 ![Stromversorgung](Stromversorgung.svg)
 
-### Aufbau des DIY-DTMF-Mischers (Methode A)
-```text
-Wemos D1 (Low-Frequenz)  o---[ 10 kΩ ]---+
-                                         |
-Wemos D2 (High-Frequenz) o---[ 10 kΩ ]---+---o---||---o  600Ω Übertrager (Primär)
-                                         |      1 µF
-                                        === 100 nF
-                                         |
-                                        GND
-
-
-FRITZ!Box (a) o---[ 1 µF / 100V ]---[ 10 kΩ / 1W ]---+---o LTV-814 Pin 1 (AC)
-                                                     |
-                                                (1N4148 antiparallel bei PC817)
-                                                     |
-FRITZ!Box (b) o--------------------------------------+---o LTV-814 Pin 2 (AC)
-
-Wemos RX (GPIO 3) o--------------------------------------o LTV-814 Pin 4 (Kollektor)
-Wemos G (GND)     o--------------------------------------o LTV-814 Pin 3 (Emitter)
-```
+---
 
 ### Arduino-Bibliotheken
 * `WiFiManager` (by tzapu)
