@@ -84,7 +84,7 @@ Du musst den Quellcode **nicht** bearbeiten oder neu kompilieren. Alle Einstellu
 
 ### Option 2: Fertige `.bin`-Datei herunterladen (für manuelles Flashen oder Browser-Update)
 Falls du die Firmware lieber manuell einspielen möchtest, kannst du die aktuellste `.bin`-Datei direkt aus dem zentralen Firmware-Ordner herunterladen:
-* 📥 **Direkt-Download:** (https://github.com/MLin2133/Smart-Pro-Flasher/raw/main/firmware/tuerklingel.bin)
+* 📥 **Direkt-Download:** (https://github.com/MLin2133/Smart-Pro-Flasher/raw/main/firmware/telefon.bin)
 
 ---
 
@@ -117,7 +117,7 @@ Falls du die Firmware lieber manuell einspielen möchtest, kannst du die aktuell
   * **Betriebsmodus & DTMF-Timing:** Umschalten zwischen *Kombi-Modus*, *Nur DTMF* und *Nur Smart-Home* sowie Anpassung der DTMF-Tonlänge (Standard: `90 ms`) und Wahlpause (Standard: `1800 ms`).
   * **Sicherheit, Relais, Glocke & Push:** Kindersicherung (`Sperre AN/AUS`), Relais-Logik (`Relais: Active-LOW / Active-HIGH`), 4-stellige Entsperr-PIN ändern, Klingel-Ton aktivieren/deaktivieren, `ntfy`-Kanal & -Server, Nachtruhe-Zeiten (Standard: `22–7 Uhr`) und NTP-Zeitserver anpassen.
 
-  * **Wartung, Anleitung & OTA:** JSON-Backup speichern (`telefon_pro_backup.json`) & wiederherstellen, Admin-/OTA-Passwort ändern, WLAN zurücksetzen, Werkseinstellungen, ESP-Neustart, direktes `.bin`-Firmware-Update im Browser sowie vollständige Bedienungsanleitung (`/anleitung`).
+  * **Wartung, Anleitung & OTA:** JSON-Backup speichern (`telefon_pro_backup.json`) & wiederherstellen, Admin-/OTA-Passwort ändern, WLAN zurücksetzen, Werkseinstellungen, ESP-Neustart, direktes `.bin`-Firmware-Update im Browser sowie vollständige Bedienungsanleitung (`http://telefon.local/anleitung`).
 
 ---
 
