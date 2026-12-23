@@ -61,11 +61,11 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 | **Anruferkennung (Opto)** | Kollektor / Emitter | `RX` (GPIO 3) / `G` | `INPUT_PULLUP`, `25 Hz` Rufsignal über `1 µF/100V` + `10 kΩ` |
 | **DFPlayer Mini *(opt.)*** | `RX` / `TX` | `TX` (GPIO 1) / `RX` (GPIO 3) | Bei USB-Upload kurz abziehen; `1 kΩ` in `RX`-Leitung |
 
-![Anschlussplan Smartes Wählscheiben-Telefon Pro](Anschlussplan.svg)
+![DIY_DTMF_Mischer_und_Übertrager](DIY_DTMF_Mischer_und_Übertrager.svg.svg)
 
 ![Umbauplan alte Telefon-Hardware](Umbau_Alte_Hardware.svg)
 
-![Umbauplan alte Telefon-Hardware](Stromversorgung.svg)
+![Stromversorgung](Stromversorgung.svg)
 
 ### Aufbau des DIY-DTMF-Mischers (Methode A)
 ```text
