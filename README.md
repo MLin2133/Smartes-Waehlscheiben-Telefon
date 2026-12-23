@@ -73,11 +73,25 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 
 ---
 
-## 🚀 Installation & Ersteinrichtung
+## 🚀 Installation
 
-1. Öffne **`Smartes_Telefon_Pro.ino`** in der Arduino IDE (stelle sicher, dass **`anleitung.h`** im selben Ordner liegt) und lade den Sketch per USB auf den Wemos D1 Mini.
-2. Verbinde dich nach dem Start mit dem offenen WLAN **`Telefon-Setup`** und hinterlege im Portal (`http://192.168.4.1`) dein 2,4-GHz-Heimnetz.
-3. Öffne anschließend **`http://telefon.local`** im Browser und durchlaufe den **Ersteinrichtungs-Assistenten**:
+Du musst den Quellcode **nicht** bearbeiten oder neu kompilieren. Alle Einstellungen (WLAN, API-Keys, Passwörter, Grenzwerte und `ntfy`-Push-Kanäle) werden nach dem Flashen bequem im Browser eingerichtet.
+
+### Option 1: 1-Klick-Installation im Browser (Empfohlen)
+1. Öffne den **[Circuit Boards & Grain Web-Flasher](https://mlin2133.github.io/Smart-Pro-Flasher/)** mit **Google Chrome**, **Microsoft Edge** oder **Brave**.
+2. Verbinde deinen **Wemos D1 Mini (ESP8266)** per Daten-USB-Kabel mit dem Computer *(bei der **Smarten Spardose Pro** vorher `RX`/`TX` kurz abziehen)*.
+3. Wähle dieses Projekt aus dem Dropdown-Menü, klicke auf **„Firmware jetzt per USB flashen“** und wähle den USB-COM-Port (`CH340` / `CP2102`) aus.
+
+### Option 2: Fertige `.bin`-Datei herunterladen (für manuelles Flashen oder Browser-Update)
+Falls du die Firmware lieber manuell einspielen möchtest, kannst du die aktuellste `.bin`-Datei direkt aus dem zentralen Firmware-Ordner herunterladen:
+* 📥 **Direkt-Download:** (https://github.com/MLin2133/Smart-Pro-Flasher/raw/main/firmware/tuerklingel.bin)
+
+---
+
+## 🚀 Ersteinrichtung
+
+1. Verbinde dich nach dem Start mit dem offenen WLAN **`Telefon-Setup`** und hinterlege im Portal (`http://192.168.4.1`) dein 2,4-GHz-Heimnetz.
+2. Öffne anschließend **`http://telefon.local`** im Browser und durchlaufe den **Ersteinrichtungs-Assistenten**:
    * **Admin- & OTA-Passwort** festlegen (mindestens 4 Zeichen)
    * **4-stellige Entsperr-PIN** (`0001–9999`) für die Wählscheiben-Kindersicherung wählen
    * **Betriebsmodus** festlegen (*Kombi: Kurzwahlen + DTMF*, *Nur DTMF für FRITZ!Box* oder *Nur Smart-Home*)
