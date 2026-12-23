@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 980" width="1400" height="980" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="106%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b3d75"/>
+      <stop offset="50%" stop-color="#1358a5"/>
+      <stop offset="100%" stop-color="#0b3d75"/>
+    </linearGradient>
+    <linearGradient id="pcbBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d5ca8"/>
+      <stop offset="100%" stop-color="#083b70"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="980" fill="#f8fafc"/>
+
+  <rect x="20" y="14" width="1360" height="46" rx="10" fill="url(#headerGrad)" filter="url(#shadow)"/>
+  <text x="700" y="44" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700" letter-spacing="0.3">
+    Umbauplan – Einbindung der alten Telefon-Hardware (Wählscheibe, Hörer, Glocke &amp; Anruferkennung)
+  </text>
+
+  <!-- LEITUNGEN -->
+  <g fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 1. SCHWARZ: Gemeinsame Masse (GND) -->
+    <g stroke="#1e293b">
+      <path d="M 550 475 L 430 475 L 430 165 L 365 165"/>
+      <path d="M 430 375 L 365 375"/>
+      <!-- GND vom Optokoppler Pin 3 direkt auf den senkrechten Strang (ohne Stufe) -->
+      <path d="M 820 180 L 430 180"/>
+    </g>
+
+    <!-- 2. BLAU: Wählscheibe (nsi -> D5, nsa -> D6) & Gabelumschalter -> D7 -->
+    <g stroke="#2563eb">
+      <path d="M 365 195 L 475 195 L 475 375 L 550 375"/>
+      <path d="M 365 225 L 460 225 L 460 400 L 550 400"/>
+      <path d="M 365 345 L 445 345 L 445 425 L 550 425"/>
+    </g>
+
+    <!-- 3. TÜRKIS: Anruferkennung Optokoppler (Pin 4 -> Wemos RX) & Telefonhörer -->
+    <g stroke="#0891b2">
+      <path d="M 820 155 L 785 155 L 785 450 L 740 450"/>
+      <path d="M 140 735 L 140 775"/>
+      <path d="M 240 735 L 240 775"/>
+    </g>
+
+    <!-- 4. GRÜN: Glocken-Treiber IN1/IN2 (D0 / D3) & H-Brücke OUT1/OUT2 -> Glockenspule -->
+    <g stroke="#16a34a">
+      <path d="M 550 350 L 505 350 L 505 565 L 550 565"/>
+      <path d="M 740 400 L 765 400 L 765 595 L 740 595"/>
+      <path d="M 550 615 L 490 615 L 490 500 L 365 500"/>
+      <path d="M 550 638 L 475 638 L 475 530 L 365 530"/>
+    </g>
+
+    <!-- 5. ORANGE: DIY-DTMF (D1/D2 -> 10k -> 1uF -> 600 Ohm Übertrager Primär) -->
+    <g stroke="#ea580c">
+      <path d="M 740 350 L 820 350 L 820 315 L 860 315"/>
+      <path d="M 740 375 L 835 375 L 835 345 L 860 345"/>
+      <path d="M 960 330 L 1030 330"/>
+      <path d="M 960 360 L 1030 360"/>
+    </g>
+
+    <!-- 6. VIOLETT: Leitungs-Relais (D4 -> IN) -->
+    <path d="M 740 425 L 800 425 L 800 485 L 860 485" stroke="#9333ea"/>
+
+    <!-- 7. BRAUN / ROT: Telefonleitung a/b -->
+    <g stroke="#b45309" stroke-width="3.5">
+      <path d="M 1185 155 L 1085 155 L 1085 520 L 1020 520"/>
+      <path d="M 1085 155 L 1055 155"/>
+      <path d="M 1020 555 L 1120 555 L 1120 645 L 365 645"/>
+      <path d="M 1185 195 L 1145 195 L 1145 675 L 365 675"/>
+      <path d="M 1145 195 L 1145 180 L 1055 180"/>
+      <path d="M 1130 330 L 1165 330 L 1165 420"/>
+      <path d="M 1165 470 L 1165 555 L 1120 555"/>
+      <path d="M 1130 360 L 1145 360"/>
+    </g>
+
+    <!-- Knotenpunkte -->
+    <circle cx="430" cy="180" r="4.5" fill="#1e293b"/>
+    <circle cx="430" cy="375" r="4.5" fill="#1e293b"/>
+    <circle cx="1085" cy="155" r="4.5" fill="#b45309"/>
+    <circle cx="1145" cy="195" r="4.5" fill="#b45309"/>
+    <circle cx="1145" cy="360" r="4.5" fill="#b45309"/>
+    <circle cx="1120" cy="555" r="4.5" fill="#b45309"/>
+    </g>
+
+  <!-- LINKE SPALTE: ALTE TELEFON-HARDWARE -->
+  <!-- A1. WÄHLSCHEIBE (IWV) -->
+  <g filter="url(#shadow)">
+    <rect x="25" y="76" width="340" height="175" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="38" y="85" width="314" height="24" rx="6" fill="#fef3c7"/>
+    <text x="195" y="102" text-anchor="middle" fill="#92400e" font-size="12.5" font-weight="700">1. Mechanische Wählscheibe (von Platine trennen!)</text>
+    <circle cx="105" cy="180" r="54" fill="#1e293b" stroke="#475569" stroke-width="2.5"/>
+    <circle cx="105" cy="180" r="22" fill="#cbd5e1"/>
+    <circle cx="105" cy="142" r="6" fill="#f8fafc"/><circle cx="132" cy="153" r="6" fill="#f8fafc"/>
+    <circle cx="143" cy="180" r="6" fill="#f8fafc"/><circle cx="132" cy="207" r="6" fill="#f8fafc"/>
+    <circle cx="105" cy="218" r="6" fill="#f8fafc"/><circle cx="78" cy="207" r="6" fill="#f8fafc"/>
+    <circle cx="67" cy="180" r="6" fill="#f8fafc"/><circle cx="78" cy="153" r="6" fill="#f8fafc"/>
+    <text x="105" y="184" text-anchor="middle" fill="#0f172a" font-size="10" font-weight="800">IWV</text>
+
+    <g font-size="10.5" font-weight="700" text-anchor="end">
+      <text x="352" y="169" fill="#1e293b">Gemeinsamer Pol → GND</text>
+      <text x="352" y="199" fill="#2563eb">nsi (Impulskontakt) → D5</text>
+      <text x="352" y="229" fill="#2563eb">nsa (Arbeitskontakt) → D6</text>
+    </g>
+    <circle cx="365" cy="165" r="4.5" fill="#1e293b" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="365" cy="195" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="365" cy="225" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>
+  </g>
+
+  <!-- A2. GABELUMSCHALTER -->
+  <g filter="url(#shadow)">
+    <rect x="25" y="268" width="340" height="135" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="38" y="277" width="314" height="24" rx="6" fill="#fef3c7"/>
+    <text x="195" y="294" text-anchor="middle" fill="#92400e" font-size="12.5" font-weight="700">2. Gabelumschalter (1 Kontakt trennen!)</text>
+    <text x="42" y="320" fill="#475569" font-size="10.5">Potenzialfreier Kontakt (abgehoben = geschlossen):</text>
+    <text x="352" y="349" text-anchor="end" fill="#2563eb" font-size="11" font-weight="700">Schaltkontakt → D7 (INPUT_PULLUP)</text>
+    <text x="352" y="379" text-anchor="end" fill="#1e293b" font-size="11" font-weight="700">Gegenkontakt → GND</text>
+    <circle cx="365" cy="345" r="4.5" fill="#2563eb" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="365" cy="375" r="4.5" fill="#1e293b" stroke="#fff" stroke-width="1.2"/>
+  </g>
+
+  <!-- A3. MECHANISCHE MESSINGGLOCKE -->
+  <g filter="url(#shadow)">
+    <rect x="25" y="420" width="340" height="135" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="38" y="429" width="314" height="24" rx="6" fill="#fef3c7"/>
+    <text x="195" y="446" text-anchor="middle" fill="#92400e" font-size="12.5" font-weight="700">3. Weckerspule / Glocke (von Platine trennen!)</text>
+    <circle cx="88" cy="505" r="30" fill="#fbbf24" stroke="#b45309" stroke-width="2.5"/>
+    <circle cx="88" cy="505" r="7" fill="#78350f"/>
+    <text x="135" y="478" fill="#475569" font-size="10">Alten 1µF Weckerkondensator abklemmen!</text>
+    <text x="352" y="504" text-anchor="end" fill="#16a34a" font-size="11" font-weight="700">Spule Anschluss 1 → H-Brücke OUT1</text>
+    <text x="352" y="534" text-anchor="end" fill="#16a34a" font-size="11" font-weight="700">Spule Anschluss 2 → H-Brücke OUT2</text>
+    <circle cx="365" cy="500" r="4.5" fill="#16a34a" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="365" cy="530" r="4.5" fill="#16a34a" stroke="#fff" stroke-width="1.2"/>
+  </g>
+
+  <!-- A4. ORIGINALE SPRECHKREIS-PLATINE & TELEFONHÖRER -->
+  <g filter="url(#shadow)">
+    <rect x="25" y="572" width="340" height="163" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+    <rect x="38" y="581" width="314" height="24" rx="6" fill="#dcfce7"/>
+    <text x="195" y="598" text-anchor="middle" fill="#166534" font-size="12.5" font-weight="700">4. Originale Sprechkreis-Platine (BLEIBT DRIN!)</text>
+    <text x="42" y="622" fill="#14532d" font-size="10.5" font-weight="600">Gabelübertrager &amp; Sprechkreis bleiben unverändert:</text>
+    <text x="352" y="649" text-anchor="end" fill="#b45309" font-size="11" font-weight="700">Klemme La ← Relais NO + DTMF (1µF)</text>
+    <text x="352" y="679" text-anchor="end" fill="#b45309" font-size="11" font-weight="700">Klemme Lb ← FRITZ!Box b + Übertrager</text>
+    <text x="195" y="718" text-anchor="middle" fill="#0891b2" font-size="11" font-weight="700">↓ Mikrofonkapsel &amp; Hörkapsel bleiben original ↓</text>
+    <circle cx="365" cy="645" r="4.5" fill="#b45309" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="365" cy="675" r="4.5" fill="#b45309" stroke="#fff" stroke-width="1.2"/>
+
+    <rect x="45" y="775" width="290" height="58" rx="12" fill="#0891b2"/>
+    <text x="190" y="801" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">Telefonhörer (Original)</text>
+    <text x="190" y="821" text-anchor="middle" fill="#cffafe" font-size="11" font-weight="600">Mikrofon &amp; Hörkapsel über Sprechkreis</text>
+  </g>
+
+  <!-- WEMOS D1 MINI (OPTION A: Kurze Pin-Namen innen, Funktionen außen) -->
+  <g filter="url(#shadow)">
+    <rect x="550" y="230" width="190" height="275" rx="14" fill="url(#pcbBlue)" stroke="#082f49" stroke-width="2"/>
+    <!-- Antenne oben -->
+    <rect x="573" y="238" width="144" height="32" rx="4" fill="#0f172a"/>
+    <path d="M 581 262 L 581 246 L 597 246 L 597 262 L 613 262 L 613 246 L 629 246 L 629 262 L 645 262 L 645 246 L 661 246" fill="none" stroke="#eab308" stroke-width="2.5"/>
+    <!-- ESP-Modul -->
+    <rect x="591" y="284" width="108" height="106" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+    <text x="645" y="342" text-anchor="middle" fill="#334155" font-size="13.5" font-weight="700">ESP8266</text>
+    <!-- Titel unten -->
+    <text x="645" y="432" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">Wemos D1 Mini</text>
+
+    <!-- Linke Pin-Beschriftungen (kurz) -->
+    <g fill="#ffffff" font-size="11" font-weight="700">
+      <text x="565" y="304">RST</text>
+      <text x="565" y="329">A0</text>
+      <text x="565" y="354">D0</text>
+      <text x="565" y="379">D5</text>
+      <text x="565" y="404">D6</text>
+      <text x="565" y="429">D7</text>
+      <text x="565" y="454">D8</text>
+      <text x="565" y="479">G</text>
+    </g>
+
+    <!-- Rechte Pin-Beschriftungen (kurz) -->
+  <g font-size="10" font-weight="700" text-anchor="start" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">
+    <text x="750" y="344" fill="#c2410c">DTMF Low</text>
+    <text x="750" y="369" fill="#c2410c">DTMF High</text>
+    <text x="750" y="394" fill="#15803d">Glocke IN2</text>
+    <text x="750" y="419" fill="#7e22ce">Relais IN</text>
+    <text x="750" y="444" fill="#0e7490">Anruf-Optokoppler</text>
+  </g>
+
+    <!-- Lötaugen Links -->
+    <g stroke="#eab308" stroke-width="2">
+      <circle cx="550" cy="300" r="4.5" fill="#1e293b"/>
+      <circle cx="550" cy="325" r="4.5" fill="#1e293b"/>
+      <circle cx="550" cy="350" r="4.5" fill="#16a34a"/>
+      <circle cx="550" cy="375" r="4.5" fill="#2563eb"/>
+      <circle cx="550" cy="400" r="4.5" fill="#2563eb"/>
+      <circle cx="550" cy="425" r="4.5" fill="#2563eb"/>
+      <circle cx="550" cy="450" r="4.5" fill="#1e293b"/>
+      <circle cx="550" cy="475" r="4.5" fill="#1e293b"/>
+    </g>
+
+    <!-- Lötaugen Rechts -->
+    <g stroke="#eab308" stroke-width="2">
+      <circle cx="740" cy="300" r="4.5" fill="#1e293b"/>
+      <circle cx="740" cy="325" r="4.5" fill="#ea580c"/>
+      <circle cx="740" cy="350" r="4.5" fill="#ea580c"/>
+      <circle cx="740" cy="375" r="4.5" fill="#ea580c"/>
+      <circle cx="740" cy="400" r="4.5" fill="#16a34a"/>
+      <circle cx="740" cy="425" r="4.5" fill="#9333ea"/>
+      <circle cx="740" cy="450" r="4.5" fill="#0891b2"/>
+      <circle cx="740" cy="475" r="4.5" fill="#dc2626"/>
+    </g>
+  </g>
+
+  <!-- EXTERNE FUNKTIONS-LABELS AM WEMOS D1 MINI -->
+  <g font-size="10" font-weight="700" text-anchor="end" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">
+    <text x="540" y="344" fill="#15803d">Glocke IN1</text>
+    <text x="540" y="369" fill="#1d4ed8">nsi Impuls</text>
+    <text x="540" y="394" fill="#1d4ed8">nsa Aktiv</text>
+    <text x="540" y="419" fill="#1d4ed8">Gabel</text>
+    <text x="540" y="469" fill="#1e293b">GND</text>
+  </g>
+
+  <g font-size="10" font-weight="700" text-anchor="start">
+    <text x="750" y="344" fill="#c2410c">DTMF Low</text>
+    <text x="750" y="369" fill="#c2410c">DTMF High</text>
+    <text x="750" y="394" fill="#15803d">Glocke IN2</text>
+    <text x="750" y="419" fill="#7e22ce">Relais IN</text>
+    <text x="750" y="444" fill="#0e7490">Anruf-Optokoppler</text>
+  </g>
+
+  <!-- AC-OPTOKOPPLER (EINGEHENDE ANRUFERKENNUNG) -->
+  <g filter="url(#shadow)">
+    <rect x="820" y="88" width="235" height="145" rx="12" fill="#ffffff" stroke="#0891b2" stroke-width="2"/>
+    <rect x="832" y="96" width="211" height="24" rx="6" fill="#cffafe"/>
+    <text x="937" y="113" text-anchor="middle" fill="#155e75" font-size="12" font-weight="700">Anruferkennung (AC-Opto)</text>
+    <text x="937" y="135" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">LTV-814 (oder PC817 + 1N4148)</text>
+
+    <text x="832" y="159" fill="#0891b2" font-size="10.5" font-weight="700">Pin 4 → Wemos RX</text>
+    <text x="832" y="184" fill="#1e293b" font-size="10.5" font-weight="700">Pin 3 → Wemos GND</text>
+
+    <text x="1043" y="159" text-anchor="end" fill="#b45309" font-size="10" font-weight="700">Pin 1 ← 1µF/100V + 10k</text>
+    <text x="1043" y="184" text-anchor="end" fill="#b45309" font-size="10" font-weight="700">Pin 2 ← FRITZ!Box b</text>
+
+    <text x="937" y="218" text-anchor="middle" fill="#0e7490" font-size="8.8" font-weight="700">Erkennt 25 Hz Rufspannung (100% galvanisch getrennt)</text>
+
+    <circle cx="820" cy="155" r="4.5" fill="#0891b2" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="820" cy="180" r="4.5" fill="#1e293b" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="1055" cy="155" r="4.5" fill="#b45309" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="1055" cy="180" r="4.5" fill="#b45309" stroke="#fff" stroke-width="1.2"/>
+  </g>
+
+  <!-- H-BRÜCKE (GLOCKEN-TREIBER) -->
+  <g filter="url(#shadow)">
+    <rect x="550" y="530" width="190" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="562" y="538" width="166" height="22" rx="5" fill="#dcfce7"/>
+    <text x="645" y="553" text-anchor="middle" fill="#166534" font-size="11.5" font-weight="700">H-Brücke (L298N / DRV8833)</text>
+    <text x="562" y="575" fill="#16a34a" font-size="10.5" font-weight="700">IN1 (D0)</text>
+    <text x="728" y="599" text-anchor="end" fill="#16a34a" font-size="10.5" font-weight="700">IN2 (D3)</text>
+    <text x="562" y="619" fill="#16a34a" font-size="10.5" font-weight="700">OUT1 → Glocke</text>
+    <text x="562" y="642" fill="#16a34a" font-size="10.5" font-weight="700">OUT2 → Glocke (VM=12V)</text>
+    <circle cx="550" cy="565" r="4" fill="#16a34a"/>
+    <circle cx="740" cy="595" r="4" fill="#16a34a"/>
+    <circle cx="550" cy="615" r="4" fill="#16a34a"/>
+    <circle cx="550" cy="638" r="4" fill="#16a34a"/>
+  </g>
+
+  <!-- DIY-DTMF MISCHER & 600 OHM ÜBERTRAGER -->
+  <g filter="url(#shadow)">
+    <rect x="860" y="280" width="270" height="115" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="872" y="288" width="246" height="22" rx="5" fill="#ffedd5"/>
+    <text x="995" y="303" text-anchor="middle" fill="#9a3412" font-size="11.5" font-weight="700">DIY-DTMF Mischer &amp; 600Ω Übertrager</text>
+    <text x="872" y="327" fill="#ea580c" font-size="10" font-weight="700">D1/D2 → 2×10kΩ + 100nF</text>
+    <text x="872" y="353" fill="#475569" font-size="10" font-weight="600">→ 1µF → Übertrager (1:1)</text>
+    <text x="1118" y="334" text-anchor="end" fill="#b45309" font-size="10" font-weight="700">Sek. 1 → 1µF/100V</text>
+    <text x="1118" y="364" text-anchor="end" fill="#b45309" font-size="10" font-weight="700">Sek. 2 → Leitung b</text>
+    <circle cx="860" cy="315" r="4" fill="#ea580c"/>
+    <circle cx="860" cy="345" r="4" fill="#ea580c"/>
+    <circle cx="1130" cy="330" r="4" fill="#b45309"/>
+    <circle cx="1130" cy="360" r="4" fill="#b45309"/>
+  </g>
+
+  <!-- KOPPELKONDENSATOR 1uF / 100V -->
+  <g filter="url(#shadow)">
+    <rect x="1095" y="420" width="140" height="50" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="1165" y="442" text-anchor="middle" fill="#92400e" font-size="11.5" font-weight="700">1 µF / 100 V</text>
+    <text x="1165" y="459" text-anchor="middle" fill="#78350f" font-size="9.5" font-weight="600">Folienkondensator!</text>
+  </g>
+
+  <!-- LEITUNGS-RELAIS (HOOK) -->
+  <g filter="url(#shadow)">
+    <rect x="860" y="460" width="160" height="118" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="870" y="468" width="140" height="22" rx="5" fill="#f3e8ff"/>
+    <text x="940" y="483" text-anchor="middle" fill="#6b21a8" font-size="11.5" font-weight="700">Leitungs-Relais</text>
+    <text x="872" y="504" fill="#9333ea" font-size="10.5" font-weight="700">IN (von D4)</text>
+    <text x="1008" y="524" text-anchor="end" fill="#b45309" font-size="10.5" font-weight="700">COM (FRITZ!Box a)</text>
+    <text x="1008" y="559" text-anchor="end" fill="#b45309" font-size="10.5" font-weight="700">NO (zu Platine La)</text>
+    <circle cx="860" cy="485" r="4" fill="#9333ea"/>
+    <circle cx="1020" cy="520" r="4" fill="#b45309"/>
+    <circle cx="1020" cy="555" r="4" fill="#b45309"/>
+  </g>
+
+  <!-- FRITZ!BOX FON 1 / TAE -->
+  <g filter="url(#shadow)">
+    <rect x="1185" y="95" width="190" height="130" rx="14" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+    <text x="1285" y="132" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">FRITZ!Box</text>
+    <text x="1285" y="152" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="600">FON 1 / FON 2 (a/b)</text>
+    <text x="1202" y="160" fill="#fca5a5" font-size="11" font-weight="700">Ader a</text>
+    <text x="1202" y="200" fill="#fca5a5" font-size="11" font-weight="700">Ader b</text>
+    <circle cx="1185" cy="155" r="4.5" fill="#b45309" stroke="#fff" stroke-width="1.2"/>
+    <circle cx="1185" cy="195" r="4.5" fill="#b45309" stroke="#fff" stroke-width="1.2"/>
+  </g>
+
+  <!-- UNTERE INFOBOX: ZUSAMMENFASSUNG -->
+  <g filter="url(#shadow)">
+    <rect x="365" y="750" width="1010" height="215" rx="12" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+    <path d="M 365 762 Q 365 750 377 750 L 1363 750 Q 1375 750 1375 762 L 1375 785 L 365 785 Z" fill="#1e40af"/>
+    <text x="382" y="773" fill="#ffffff" font-size="15" font-weight="700">Zusammenfassung: Was bleibt original &amp; was wird umgeklemmt?</text>
+    <g font-size="12.2" fill="#1e293b">
+      <text x="382" y="810"><tspan font-weight="700" fill="#16a34a">✓ Bleibt original:</tspan> Hörer (Mikrofonkapsel + Hörkapsel) und die Sprechkreis-Platine im Telefon bleiben unverändert.</text>
+      <text x="382" y="838"><tspan font-weight="700" fill="#2563eb">✓ Potenzialfrei an ESP8266:</tspan> Wählscheibe (nsi → D5, nsa → D6) und 1 Kontakt des Gabelumschalters (→ D7) von alter Platine trennen.</text>
+      <text x="382" y="866"><tspan font-weight="700" fill="#16a34a">✓ Mechanischer Wecker:</tspan> Glockenspule (ohne alten 1µF Kondensator) direkt an OUT1/OUT2 der 12V H-Brücke anschließen.</text>
+      <text x="382" y="894"><tspan font-weight="700" fill="#0891b2">✓ Eingehende Anrufe:</tspan> AC-Optokoppler (LTV-814) über <tspan font-weight="700">1µF/100V + 10kΩ/1W</tspan> an a/b-Leitung → <tspan font-weight="700">RX (GPIO 3)</tspan> erkennt 25Hz-Rufsignal.</text>
+      <text x="382" y="922"><tspan font-weight="700" fill="#dc2626">✓ Galvanische Trennung:</tspan> DTMF-Signal über 600Ω-Übertrager + ungepolten <tspan font-weight="700">1µF / 100V Folienkondensator</tspan> einspeisen!</text>
+      <text x="382" y="950"><tspan font-weight="700" fill="#64748b">✓ Stromversorgung:</tspan> 12V DC Netzteil für Glocke (H-Brücke) + 5V Step-Down-Wandler (LM2596 mit 470µF Elko) für Wemos &amp; Relais.</text>
+    </g>
+  </g>
+</svg>

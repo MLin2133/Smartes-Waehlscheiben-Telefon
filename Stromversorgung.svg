@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif">
+  <defs>
+    <linearGradient id="topGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d3b8e"/>
+      <stop offset="50%" stop-color="#1565c0"/>
+      <stop offset="100%" stop-color="#0d3b8e"/>
+    </linearGradient>
+    <style>
+      .bg { fill: #f4f7fb; }
+      .card { fill: #ffffff; stroke: #cfd9e6; stroke-width: 1.8; rx: 12; }
+      .pill { fill: #e3ecfa; rx: 6; }
+      .mod-title { fill: #0d3b8e; font-size: 12.5px; font-weight: bold; text-anchor: middle; }
+      .pin-txt { fill: #334155; font-size: 10.5px; font-family: monospace; font-weight: bold; }
+      .esp-pin { fill: #ffffff; font-size: 11px; font-family: monospace; font-weight: bold; }
+      .tbl-hdr { fill: #ffffff; font-size: 13px; font-weight: bold; }
+      .tbl-txt { fill: #1e293b; font-size: 11px; }
+      .note-txt { fill: #1e293b; font-size: 11.5px; }
+      .w-12v { stroke: #d32f2f; stroke-width: 2.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .w-5v  { stroke: #ef6c00; stroke-width: 2.6; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .w-gnd { stroke: #263238; stroke-width: 2.4; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1200" height="880"/>
+
+  <!-- TOP BANNER -->
+  <rect x="20" y="14" width="1160" height="44" rx="10" fill="url(#topGrad)"/>
+  <text x="600" y="42" fill="#ffffff" font-size="19" font-weight="bold" text-anchor="middle">Smartes Wählscheiben-Telefon Pro (ESP8266) – Stromversorgung</text>
+
+  <!-- OBEN LINKS: WÄHLSCHEIBE (IWV) -->
+  <rect x="20" y="74" width="185" height="190" class="card"/>
+  <rect x="32" y="84" width="161" height="24" class="pill"/>
+  <text x="112" y="100" class="mod-title">Wählscheibe (IWV)</text>
+  <circle cx="112" cy="172" r="46" fill="#15449c" stroke="#0d3b8e" stroke-width="2"/>
+  <circle cx="112" cy="172" r="26" fill="#cbd5e1"/>
+  <circle cx="112" cy="172" r="14" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+  <text x="64" y="250" class="pin-txt" text-anchor="middle">nsi</text>
+  <text x="112" y="250" class="pin-txt" text-anchor="middle">nsa</text>
+  <text x="160" y="250" class="pin-txt" text-anchor="middle">GND</text>
+  <circle cx="64" cy="264" r="4" fill="#1976d2"/>
+  <circle cx="112" cy="264" r="4" fill="#2e7d32"/>
+  <circle cx="160" cy="264" r="4" fill="#263238"/>
+
+  <!-- OBEN MITTE-LINKS: GABELUMSCHALTER -->
+  <rect x="225" y="74" width="175" height="190" class="card"/>
+  <rect x="237" y="84" width="151" height="24" class="pill"/>
+  <text x="312" y="100" class="mod-title">Gabelumschalter</text>
+  <rect x="255" y="122" width="114" height="96" rx="10" fill="#15449c"/>
+  <rect x="284" y="140" width="56" height="56" rx="6" fill="#94a3b8"/>
+  <circle cx="312" cy="168" r="16" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <text x="282" y="250" class="pin-txt" text-anchor="middle">HOOK</text>
+  <text x="342" y="250" class="pin-txt" text-anchor="middle">GND</text>
+  <circle cx="282" cy="264" r="4" fill="#00838f"/>
+  <circle cx="342" cy="264" r="4" fill="#263238"/>
+
+  <!-- OBEN MITTE-RECHTS: GLOCKEN-TREIBER (H-BRÜCKE) -->
+  <rect x="615" y="74" width="235" height="190" class="card"/>
+  <rect x="627" y="84" width="211" height="24" class="pill"/>
+  <text x="732" y="100" class="mod-title">Glocken-Treiber (H-Brücke)</text>
+  <rect x="645" y="120" width="174" height="98" rx="8" fill="#1e293b"/>
+  <rect x="705" y="142" width="54" height="54" rx="6" fill="#ffd54f"/>
+  <circle cx="732" cy="169" r="15" fill="#ef6c00"/>
+  <text x="642" y="250" class="pin-txt" text-anchor="middle">12V</text>
+  <text x="678" y="250" class="pin-txt" text-anchor="middle">IN1</text>
+  <text x="714" y="250" class="pin-txt" text-anchor="middle">IN2</text>
+  <text x="750" y="250" class="pin-txt" text-anchor="middle">GND</text>
+  <text x="790" y="250" class="pin-txt" text-anchor="middle">OUT1</text>
+  <text x="828" y="250" class="pin-txt" text-anchor="middle">OUT2</text>
+  <circle cx="642" cy="264" r="4" fill="#d32f2f"/>
+  <circle cx="678" cy="264" r="4" fill="#7b1fa2"/>
+  <circle cx="714" cy="264" r="4" fill="#6d4c41"/>
+  <circle cx="750" cy="264" r="4" fill="#263238"/>
+  <circle cx="790" cy="264" r="4" fill="#546e7a"/>
+  <circle cx="828" cy="264" r="4" fill="#546e7a"/>
+
+  <!-- OBEN RECHTS: TELEFON-WECKER & AMTSLEITUNG TAE a/b -->
+  <rect x="985" y="74" width="195" height="330" class="card"/>
+  <rect x="997" y="84" width="171" height="24" class="pill"/>
+  <text x="1082" y="100" class="mod-title">Wecker &amp; TAE Amt (a/b)</text>
+  <rect x="1018" y="120" width="130" height="145" rx="12" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+  <circle cx="1083" cy="172" r="30" fill="#e2e8f0" stroke="#334155" stroke-width="2.5"/>
+  <rect x="1079" y="156" width="8" height="32" rx="4" fill="#1e293b"/>
+  <text x="1083" y="224" fill="#1e293b" font-size="11" font-weight="bold" text-anchor="middle">Messing-Glocke</text>
+  <rect x="1038" y="286" width="90" height="94" rx="8" fill="#1e293b"/>
+  <text x="1083" y="318" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">TAE-Dose</text>
+  <text x="1083" y="336" fill="#94a3b8" font-size="10" text-anchor="middle">FRITZ!Box a/b</text>
+  <rect x="973" y="154" width="24" height="14" rx="3" fill="#546e7a"/><text x="1004" y="165" class="pin-txt">W1</text>
+  <rect x="973" y="182" width="24" height="14" rx="3" fill="#546e7a"/><text x="1004" y="193" class="pin-txt">W2</text>
+  <rect x="973" y="306" width="24" height="14" rx="3" fill="#1976d2"/><text x="1004" y="317" class="pin-txt">Amt a</text>
+  <rect x="973" y="344" width="24" height="14" rx="3" fill="#00838f"/><text x="1004" y="355" class="pin-txt">Amt b</text>
+
+  <!-- MITTE LINKS: DIY-DTMF MISCHER (RC) -->
+  <rect x="20" y="300" width="215" height="155" class="card"/>
+  <rect x="32" y="310" width="191" height="24" class="pill"/>
+  <text x="127" y="326" class="mod-title">DIY-DTMF Mischer (RC)</text>
+  <rect x="34" y="341" width="166" height="106" rx="8" fill="#1565c0"/>
+  <line x1="200" y1="360" x2="96" y2="360" stroke="#90caf9" stroke-width="2.2"/>
+  <rect x="52" y="353" width="44" height="14" rx="3" fill="#ffd54f" stroke="#b45309"/>
+  <text x="74" y="363" font-size="9" font-weight="bold" text-anchor="middle">10kΩ</text>
+  <line x1="200" y1="386" x2="96" y2="386" stroke="#80deea" stroke-width="2.2"/>
+  <rect x="52" y="379" width="44" height="14" rx="3" fill="#ffd54f" stroke="#b45309"/>
+  <text x="74" y="389" font-size="9" font-weight="bold" text-anchor="middle">10kΩ</text>
+  <path d="M 52 360 L 44 360 L 44 412 L 114 412" stroke="#ffcc80" stroke-width="2.2" fill="none"/>
+  <line x1="44" y1="386" x2="52" y2="386" stroke="#ffcc80" stroke-width="2.2"/>
+  <circle cx="44" cy="386" r="3" fill="#ffcc80"/>
+  <line x1="74" y1="412" x2="74" y2="419" stroke="#ffffff" stroke-width="2"/>
+  <rect x="56" y="419" width="36" height="12" rx="2" fill="#cbd5e1"/>
+  <text x="74" y="428" font-size="8" font-weight="bold" text-anchor="middle">100nF</text>
+  <line x1="74" y1="431" x2="74" y2="439" stroke="#263238" stroke-width="2.2"/>
+  <line x1="74" y1="439" x2="235" y2="439" stroke="#263238" stroke-width="2.4"/>
+  <rect x="114" y="405" width="32" height="14" rx="2" fill="#fbbf24"/>
+  <text x="130" y="415" font-size="8.5" font-weight="bold" text-anchor="middle">1µF</text>
+  <line x1="146" y1="412" x2="235" y2="412" stroke="#ef6c00" stroke-width="2.6"/>
+  <line x1="200" y1="360" x2="235" y2="360" stroke="#1976d2" stroke-width="2.4"/>
+  <line x1="200" y1="386" x2="235" y2="386" stroke="#00838f" stroke-width="2.4"/>
+  <circle cx="235" cy="360" r="4" fill="#1976d2"/><text x="228" y="363" class="pin-txt" text-anchor="end">D1</text>
+  <circle cx="235" cy="386" r="4" fill="#00838f"/><text x="228" y="389" class="pin-txt" text-anchor="end">D2</text>
+  <circle cx="235" cy="412" r="4" fill="#ef6c00"/><text x="228" y="415" class="pin-txt" text-anchor="end">OUT</text>
+  <circle cx="235" cy="439" r="4" fill="#263238"/><text x="228" y="442" class="pin-txt" text-anchor="end">GND</text>
+
+  <!-- UNTEN LINKS: LEITUNGS-ÜBERTRAGER 600Ω:600Ω -->
+  <rect x="20" y="472" width="215" height="150" class="card"/>
+  <rect x="32" y="482" width="191" height="24" class="pill"/>
+  <text x="127" y="498" class="mod-title">Übertrager 600Ω:600Ω (1:1)</text>
+  <rect x="44" y="528" width="112" height="76" rx="8" fill="#1976d2"/>
+  <rect x="81" y="514" width="38" height="16" rx="6" fill="#cbd5e1" stroke="#64748b"/>
+  <text x="100" y="562" fill="#ffffff" font-size="11" font-weight="bold" text-anchor="middle">EI-14 (600Ω)</text>
+  <text x="100" y="578" fill="#dbeafe" font-size="9" text-anchor="middle">Galvanisch getrennt</text>
+  <circle cx="235" cy="526" r="4" fill="#ef6c00"/><text x="228" y="529" class="pin-txt" text-anchor="end">P1 (IN)</text>
+  <circle cx="235" cy="552" r="4" fill="#263238"/><text x="228" y="555" class="pin-txt" text-anchor="end">P2 (GND)</text>
+  <circle cx="235" cy="578" r="4" fill="#1976d2"/><text x="228" y="581" class="pin-txt" text-anchor="end">S1 (a)</text>
+  <circle cx="235" cy="604" r="4" fill="#00838f"/><text x="228" y="607" class="pin-txt" text-anchor="end">S2 (b)</text>
+  <!-- ZENTRUM: WEMOS D1 MINI (ESP8266) -->
+  <rect x="420" y="315" width="195" height="275" rx="14" fill="#0d3b8e" stroke="#082567" stroke-width="2"/>
+  <rect x="438" y="330" width="159" height="26" rx="4" fill="#1e293b"/>
+  <path d="M448 349 h10 v-12 h10 v12 h10 v-12 h10 v12 h10 v-12 h10 v12" stroke="#fbbf24" stroke-width="2.2" fill="none"/>
+  <rect x="472" y="388" width="90" height="105" rx="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+  <text x="517" y="438" fill="#1e293b" font-size="12" font-weight="bold" text-anchor="middle">ESP8266</text>
+  <text x="517" y="454" fill="#475569" font-size="9.5" font-weight="bold" text-anchor="middle">Wemos D1 Mini</text>
+
+  <!-- Linke Pin-Leiste -->
+  <circle cx="420" cy="372" r="4" fill="#d32f2f"/><text x="430" y="376" class="esp-pin">RST</text>
+  <circle cx="420" cy="400" r="4" fill="#94a3b8"/><text x="430" y="404" class="esp-pin">A0</text>
+  <circle cx="420" cy="428" r="4" fill="#7b1fa2"/><text x="430" y="432" class="esp-pin">D0</text>
+  <circle cx="420" cy="456" r="4" fill="#1976d2"/><text x="430" y="460" class="esp-pin">D5</text>
+  <circle cx="420" cy="484" r="4" fill="#2e7d32"/><text x="430" y="488" class="esp-pin">D6</text>
+  <circle cx="420" cy="512" r="4" fill="#00838f"/><text x="430" y="516" class="esp-pin">D7</text>
+  <circle cx="420" cy="540" r="4" fill="#546e7a"/><text x="430" y="544" class="esp-pin">D8</text>
+  <circle cx="420" cy="568" r="4" fill="#fbc02d"/><text x="430" y="572" class="esp-pin">3V3</text>
+
+  <!-- Rechte Pin-Leiste -->
+  <circle cx="615" cy="372" r="4" fill="#546e7a"/><text x="605" y="376" class="esp-pin" text-anchor="end">TX</text>
+  <circle cx="615" cy="400" r="4" fill="#546e7a"/><text x="605" y="404" class="esp-pin" text-anchor="end">RX</text>
+  <circle cx="615" cy="428" r="4" fill="#1976d2"/><text x="605" y="432" class="esp-pin" text-anchor="end">D1</text>
+  <circle cx="615" cy="456" r="4" fill="#00838f"/><text x="605" y="460" class="esp-pin" text-anchor="end">D2</text>
+  <circle cx="615" cy="484" r="4" fill="#6d4c41"/><text x="605" y="488" class="esp-pin" text-anchor="end">D3</text>
+  <circle cx="615" cy="512" r="4" fill="#2e7d32"/><text x="605" y="516" class="esp-pin" text-anchor="end">D4</text>
+  <circle cx="615" cy="540" r="4" fill="#263238"/><text x="605" y="544" class="esp-pin" text-anchor="end">G</text>
+  <circle cx="615" cy="568" r="4" fill="#ef6c00"/><text x="605" y="572" class="esp-pin" text-anchor="end">5V</text>
+
+  <!-- MITTE RECHTS: 5V LEITUNGS-RELAIS (HOOK) -->
+  <rect x="745" y="305" width="185" height="175" class="card"/>
+  <rect x="757" y="315" width="161" height="24" class="pill"/>
+  <text x="837" y="331" class="mod-title">Leitungs-Relais (Hook)</text>
+  <rect x="772" y="348" width="131" height="114" rx="8" fill="#15449c"/>
+  <circle cx="745" cy="364" r="4" fill="#ef6c00"/><text x="754" y="367" class="pin-txt">VCC</text>
+  <circle cx="745" cy="404" r="4" fill="#2e7d32"/><text x="754" y="407" class="pin-txt">IN</text>
+  <circle cx="745" cy="444" r="4" fill="#263238"/><text x="754" y="447" class="pin-txt">GND</text>
+  <circle cx="930" cy="380" r="4" fill="#1976d2"/><text x="921" y="383" class="pin-txt" text-anchor="end">COM</text>
+  <circle cx="930" cy="428" r="4" fill="#1976d2"/><text x="921" y="431" class="pin-txt" text-anchor="end">NO</text>
+
+  <!-- UNTEN MITTE-RECHTS: STEP-DOWN WANDLER 12V -> 5V -->
+  <rect x="720" y="505" width="230" height="110" class="card"/>
+  <rect x="732" y="514" width="206" height="22" class="pill"/>
+  <text x="835" y="529" class="mod-title">Step-Down 12V → 5V</text>
+  <rect x="742" y="542" width="186" height="38" rx="6" fill="#1565c0"/>
+  <circle cx="766" cy="561" r="9" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="794" y="551" width="24" height="20" rx="3" fill="#334155"/>
+  <rect x="836" y="553" width="16" height="16" rx="2" fill="#00acc1"/>
+  <circle cx="844" cy="561" r="3" fill="#ffd54f"/>
+  <rect x="732" y="586" width="206" height="18" rx="4" fill="#fff59d" stroke="#fbc02d"/>
+  <text x="835" y="599" font-size="10" font-weight="bold" fill="#5d4037" text-anchor="middle">Elko 470µF / 16V (Glocken-Puffer)</text>
+  <circle cx="720" cy="554" r="4" fill="#ef6c00"/>
+  <circle cx="720" cy="582" r="4" fill="#263238"/>
+  <circle cx="950" cy="554" r="4" fill="#d32f2f"/>
+  <circle cx="950" cy="582" r="4" fill="#263238"/>
+
+  <!-- UNTEN RECHTS: 12V DC NETZTEIL -->
+  <rect x="1005" y="495" width="175" height="120" rx="14" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+  <text x="1092" y="550" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">12V DC Netzteil</text>
+  <text x="1092" y="570" fill="#94a3b8" font-size="11" text-anchor="middle">(1,5A – 2A)</text>
+  <rect x="985" y="528" width="28" height="16" rx="3" fill="#d32f2f"/>
+  <rect x="985" y="564" width="28" height="16" rx="3" fill="#263238"/>
+
+  <!-- UNTEN LINKS: TABELLE PIN-BELEGUNG -->
+  <rect x="20" y="635" width="445" height="230" class="card" stroke="#1565c0"/>
+  <path d="M20 647 a12 12 0 0 1 12 -12 h421 a12 12 0 0 1 12 12 v20 h-445 z" fill="#15449c"/>
+  <text x="36" y="656" class="tbl-hdr">Bauteil</text>
+  <text x="195" y="656" class="tbl-hdr">Bauteil-Pin</text>
+  <text x="310" y="656" class="tbl-hdr">Anschluss / Pin</text>
+  <rect x="21" y="667" width="443" height="22" fill="#e8eef7"/>
+  <text x="36" y="682" class="tbl-txt" font-weight="bold">Wählscheibe (IWV)</text><text x="195" y="682" class="tbl-txt">nsi / nsa / GND</text><text x="310" y="682" class="tbl-txt">D5 / D6 / G</text>
+  <text x="36" y="706" class="tbl-txt" font-weight="bold">Gabelumschalter</text><text x="195" y="706" class="tbl-txt">HOOK / GND</text><text x="310" y="706" class="tbl-txt">D7 / G</text>
+  <rect x="21" y="714" width="443" height="22" fill="#f8fafc"/>
+  <text x="36" y="729" class="tbl-txt" font-weight="bold">DIY-DTMF Mischer</text><text x="195" y="729" class="tbl-txt">D1 / D2 / OUT / GND</text><text x="310" y="729" class="tbl-txt">D1 / D2 / P1 / G</text>
+  <text x="36" y="753" class="tbl-txt" font-weight="bold">Übertrager 600Ω (1:1)</text><text x="195" y="753" class="tbl-txt">P1-P2 / S1-S2</text><text x="310" y="753" class="tbl-txt">DTMF-G / Relais-b</text>
+  <rect x="21" y="761" width="443" height="22" fill="#f8fafc"/>
+  <text x="36" y="776" class="tbl-txt" font-weight="bold">Leitungs-Relais</text><text x="195" y="776" class="tbl-txt">VCC / IN / GND</text><text x="310" y="776" class="tbl-txt">5V / D4 / G</text>
+  <text x="36" y="800" class="tbl-txt" font-weight="bold">Glocken-Treiber</text><text x="195" y="800" class="tbl-txt">12V / IN1 / IN2</text><text x="310" y="800" class="tbl-txt">12V / D0 / D3</text>
+  <rect x="21" y="808" width="443" height="22" fill="#f8fafc"/>
+  <text x="36" y="823" class="tbl-txt" font-weight="bold">Step-Down 5V</text><text x="195" y="823" class="tbl-txt">OUT+ / OUT-</text><text x="310" y="823" class="tbl-txt">5V / G (+470µF)</text>
+  <text x="36" y="847" class="tbl-txt" font-weight="bold">Wecker / TAE Amt</text><text x="195" y="847" class="tbl-txt">W1-W2 / Amt a-b</text><text x="310" y="847" class="tbl-txt">OUT1-2 / NO-S2</text>
+
+  <!-- UNTEN MITTE: BAUHINWEISE -->
+  <rect x="480" y="635" width="380" height="230" class="card" stroke="#2e7d32"/>
+  <path d="M480 647 a12 12 0 0 1 12 -12 h356 a12 12 0 0 1 12 12 v20 h-380 z" fill="#2e7d32"/>
+  <text x="496" y="656" class="tbl-hdr">Wichtige Bauhinweise</text>
+  <circle cx="498" cy="686" r="5" fill="#2e7d32"/><text x="512" y="690" class="note-txt">Alle primären GND-Leitungen (12V, 5V, ESP, P2) verbinden.</text>
+  <circle cx="498" cy="713" r="5" fill="#2e7d32"/><text x="512" y="717" class="note-txt">Sekundärseite S1/S2 NICHT an ESP-GND (galv. Trennung!).</text>
+  <circle cx="498" cy="740" r="5" fill="#2e7d32"/><text x="512" y="744" class="note-txt">DIY-DTMF: 2× 10kΩ mischen D1+D2, 100nF glättet Sinus.</text>
+  <circle cx="498" cy="767" r="5" fill="#2e7d32"/><text x="512" y="771" class="note-txt">470µF Elko an 5V puffert Glocken- &amp; Relais-Impulse.</text>
+  <circle cx="498" cy="794" r="5" fill="#2e7d32"/><text x="512" y="798" class="note-txt">D3 (GPIO0) &amp; D4 (GPIO2) beim Boot nicht auf GND ziehen.</text>
+  <circle cx="498" cy="821" r="5" fill="#2e7d32"/><text x="512" y="825" class="note-txt">Updates kabellos via Browser (.bin) oder ArduinoOTA.</text>
+
+  <!-- UNTEN RECHTS: FARBLEGENDE (NUR STROMVERSORGUNG) -->
+  <rect x="875" y="635" width="305" height="230" class="card" stroke="#1565c0"/>
+  <path d="M875 647 a12 12 0 0 1 12 -12 h281 a12 12 0 0 1 12 12 v20 h-305 z" fill="#15449c"/>
+  <text x="891" y="656" class="tbl-hdr">Leitungsfarben (Stromversorgung)</text>
+  <line x1="895" y1="688" x2="935" y2="688" class="w-12v"/><text x="946" y="692" class="note-txt">+12V DC (Netzteil &amp; Glocke)</text>
+  <line x1="895" y1="718" x2="935" y2="718" class="w-5v"/><text x="946" y="722" class="note-txt">+5V DC (ESP8266 &amp; Relais)</text>
+  <line x1="895" y1="748" x2="935" y2="748" class="w-gnd"/><text x="946" y="752" class="note-txt">GND (Gemeinsame Masse)</text>
+
+  <!-- ==================== NUR STROMVERSORGUNGSLEITUNGEN ==================== -->
+
+  <!-- 12V Versorgung (Netzteil -> Step-Down & oben an Glocken-Treiber 12V) -->
+  <path d="M 985 536 L 968 536 L 968 554 L 950 554" class="w-12v"/>
+  <path d="M 968 536 L 968 298 L 642 298 L 642 264" class="w-12v"/>
+  <circle cx="968" cy="536" r="3.5" fill="#d32f2f"/>
+
+  <!-- 5V Versorgung (Step-Down -> Wemos 5V & Leitungs-Relais VCC) -->
+  <path d="M 720 554 L 665 554 L 665 568 L 615 568" class="w-5v"/>
+  <path d="M 665 554 L 665 364 L 745 364" class="w-5v"/>
+  <circle cx="665" cy="554" r="3.5" fill="#ef6c00"/>
+
+  <!-- Gemeinsamer primärer GND-Bus -->
+  <path d="M 985 572 L 958 572 L 958 582 L 950 582" class="w-gnd"/>
+  <path d="M 720 582 L 680 582 L 680 540 L 615 540" class="w-gnd"/>
+  <path d="M 680 540 L 680 444 L 745 444" class="w-gnd"/>
+  <path d="M 680 582 L 680 622 L 265 622 L 265 552 L 235 552" class="w-gnd"/>
+  <path d="M 265 552 L 265 439 L 235 439" class="w-gnd"/>
+  <path d="M 160 264 L 160 292 L 385 292 L 385 622" class="w-gnd"/>
+  <path d="M 342 264 L 342 292" class="w-gnd"/>
+  <path d="M 750 264 L 750 290 L 680 290 L 680 444" class="w-gnd"/>
+  <circle cx="680" cy="582" r="3.5" fill="#263238"/>
+  <circle cx="680" cy="540" r="3.5" fill="#263238"/>
+  <circle cx="265" cy="552" r="3.5" fill="#263238"/>
+  <circle cx="385" cy="622" r="3.5" fill="#263238"/>
+  <circle cx="342" cy="292" r="3.5" fill="#263238"/>
+</svg>
