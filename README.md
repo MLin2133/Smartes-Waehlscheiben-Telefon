@@ -76,7 +76,7 @@ Wemos D2 (High-Frequenz) o---[ 10 kΩ ]---+---o---||---o  600Ω Übertrager (Pri
                                         === 100 nF
                                          |
                                         GND
-```
+
 
 FRITZ!Box (a) o---[ 1 µF / 100V ]---[ 10 kΩ / 1W ]---+---o LTV-814 Pin 1 (AC)
                                                      |
