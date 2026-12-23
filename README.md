@@ -30,8 +30,6 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 * Die Adern **`a` und `b` vom TAE-Stecker** werden über den Schließerkontakt des **Leitungs-Relais (`D4`)** an die **Klemmen `La` und `Lb` der alten Telefonplatine** geführt. Sobald das Relais beim Abheben anzieht, fließt der Schleifenstrom der FRITZ!Box durch den Hörer und Mikrofon sowie Hörkapsel funktionieren sofort.
 * Die **Sekundärseite des `600 Ω : 600 Ω` Übertragers** wird über einen **ungepolten Folienkondensator (`1 µF / 100 V`)** parallel auf `La` und `Lb` geklemmt, um die DTMF-Wähltöne galvanisch getrennt in die Leitung einzuspeisen.
 
-![Umbauplan alte Telefon-Hardware](Umbau_Alte_Hardware.svg)
-
 ---
 
 ## 🛠️ Benötigte Hardware & Schaltplan
@@ -64,6 +62,10 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 | **DFPlayer Mini *(opt.)*** | `RX` / `TX` | `TX` (GPIO 1) / `RX` (GPIO 3) | Bei USB-Upload kurz abziehen; `1 kΩ` in `RX`-Leitung |
 
 ![Anschlussplan Smartes Wählscheiben-Telefon Pro](Anschlussplan.svg)
+
+![Umbauplan alte Telefon-Hardware](Umbau_Alte_Hardware.svg)
+
+![Umbauplan alte Telefon-Hardware](Stromversorgung.svg)
 
 ### Aufbau des DIY-DTMF-Mischers (Methode A)
 ```text
