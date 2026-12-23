@@ -107,7 +107,8 @@ Wemos G (GND)     o--------------------------------------o LTV-814 Pin 3 (Emitte
 ## 🎛️ Bedienung am Telefon & im Browser
 
 ### Am Wählscheiben-Telefon
-* **Normaler Anruf (DTMF-Modus):** Hörer abheben → das Leitungs-Relais schaltet den Übertrager auf die `a/b`-Leitung der FRITZ!Box (du hörst das gewohnte Freizeichen). Wähle die gewünschte Rufnummer (`1–9`, `10 Impulse = 0`). Nach jeder gewählten Ziffer erzeugt der ESP8266 automatisch den passenden **DTMF-Doppelton** über den 2-Pin-RC-Mischer.
+* **Normaler Anruf (DTMF-Modus):** Hörer abheben → das Leitungs-Relais schaltet die a/b-Leitung der FRITZ!Box auf die Sprechkreis-Platine (La/Lb) samt DTMF-Übertrager (du hörst das gewohnte Freizeichen).
+* Wähle die gewünschte Rufnummer (`1–9`, `10 Impulse = 0`). Nach jeder gewählten Ziffer erzeugt der ESP8266 automatisch den passenden **DTMF-Doppelton** über den 2-Pin-RC-Mischer.
 * **Smart-Home-Kurzwahl auslösen:** Hebe den Hörer ab und wähle eine hinterlegte Kurzwahl (z. B. `1` bis `8`). Erkennt der ESP8266 nach einer kurzen Wahlpause (`1,8 Sekunden`) eine gespeicherte Kurzwahl, führt er sofort die hinterlegte **Webhook-URL** aus (z. B. Home Assistant, ioBroker, Shelly) und sendet auf Wunsch eine `ntfy`-Push-Nachricht.
 * **Telefon entsperren (bei aktiver Kindersicherung):** Ist das Telefon gesperrt, bleibt die Amtsleitung getrennt. Wähle nach dem Abheben einfach deine **4-stellige PIN** an der Wählscheibe – das Telefon wird sofort wieder freigegeben.
 * **Klingeln lassen (Wecker, Timer & Türklingel):** Bei einem abgelaufenen Timer, einer erreichten Weckzeit oder einem eingehenden HTTP-Aufruf (`http://telefon.local/api/ring?sec=4`) läutet die originale mechanische Glocke im klassischen Doppel-Rhythmus (außerhalb der Nachtruhe).
