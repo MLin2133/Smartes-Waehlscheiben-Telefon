@@ -56,7 +56,7 @@ Verwandle ein klassisches Wählscheibentelefon (z. B. FeTAp 611 / 791 oder W48) 
 | **DIY-DTMF Mischer** | Low-Freq (`697–941 Hz`) | `D1` (GPIO 5) | Über `10 kΩ` an Mischpunkt (`100 nF` gegen `G`) |
 | **DIY-DTMF Mischer** | High-Freq (`1209–1477 Hz`) | `D2` (GPIO 4) | Über `10 kΩ` an Mischpunkt → `1 µF` → `600Ω` Übertrager |
 | **Leitungs-Relais** | `IN` (Hook-Relais) | `D4` (GPIO 2) | Schaltet Übertrager an `a/b`-Leitung (FRITZ!Box) |
-| **Glocken-Treiber** | `IN1` / `IN2` | `D0` (GPIO 16) / `D3` (GPIO 0) | Steuert H-Brücke (`DRV8833`/`L298N`) für Glockenspule |
+| **Glocken-Treiber** | IN1 / IN2 | D0 (GPIO 16) / TX (GPIO 1) | Steuert H-Brücke (DRV8833/L298N) für Glockenspule (bei USB-Upload abziehen) |
 | **Anruferkennung (Opto)** | Kollektor / Emitter | `RX` (GPIO 3) / `G` | `INPUT_PULLUP`, `25 Hz` Rufsignal über `1 µF/100V` + `10 kΩ` |
 
 ![DIY_DTMF_Mischer_und_Übertrager](DIY_DTMF_Mischer_und_Übertrager.svg)
